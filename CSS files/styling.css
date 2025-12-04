@@ -1,0 +1,54 @@
+body{
+    background-image: url(../Images/images.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+.clock{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    height: 90vh;
+    align-items: center;
+}
+
+.clock_face{
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    gap: 0px;
+    height: 400px;
+    width: 400px;
+    border: 25px solid rgb(239, 237, 237);
+    border-radius: 500px;
+    display: flex;
+}
+
+.hand{
+    position: absolute;
+    
+    
+    width: 200px;
+    height: 5px;
+    background-color: black;
+    transform-origin: 200px;
+    transition-timing-function: cubic-bezier(0.1,2.7,0.58,1);
+    transition: all 0.05s;
+    
+}
+
+.hour_hand {
+  transform: rotate(90deg);
+  
+}
+.minutes_hand {
+  transform: rotate(90deg);
+  
+}
+.seconds_hand {
+  transform: rotate(90deg);
+  
+}
